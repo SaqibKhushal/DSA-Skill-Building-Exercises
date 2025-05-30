@@ -1,3 +1,9 @@
+// In this task, we are implementing the Bubble Sort algorithm in C++ to sort an integer array in descending order.
+//  The program begins by declaring and initializing an array, then calculates its size using the sizeof operator.
+//  It prints the array before sorting, then calls the bubbleSort function where adjacent elements are compared and
+//  swapped if the right element is greater (ensuring descending order). Finally, the sorted array is printed.
+//  Key concepts are functions, nested loops, array manipulation, and sorting logic.
+
 // Including libraries to increase the functionality of the program
 #include<iostream>
 using namespace std;
